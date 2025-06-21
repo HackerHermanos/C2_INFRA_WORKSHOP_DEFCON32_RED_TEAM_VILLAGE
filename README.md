@@ -4,7 +4,7 @@
 
 Descubrirás cómo la infraestructura como código te permite crear despliegues C2 robustos y seguros, eliminando errores manuales y ahorrando tiempo valioso.
 
-[¡Revisa las diapositivas aquí!](https://docs.google.com/presentation/d/16QZhyyeSVlAqNl6Lin2Es68pUtSRrxMj/edit?usp=drive_link&ouid=113544216782604326804&rtpof=true&sd=true)
+[¡Diapositivas aquí!](https://docs.google.com/presentation/d/16QZhyyeSVlAqNl6Lin2Es68pUtSRrxMj/edit?usp=drive_link&ouid=113544216782604326804&rtpof=true&sd=true)
 
 ![](./DC32_C2_Infrastructure.png)
 
@@ -77,3 +77,11 @@ Descubrirás cómo la infraestructura como código te permite crear despliegues 
 - **Ansible**: [Herramienta de automatización para configurar y administrar sistemas](https://www.ansible.com/).
 - **VPN (Red Privada Virtual)**: [Conexión segura y encriptada sobre una red menos segura](https://es.wikipedia.org/wiki/Red_privada_virtual).
 - **Security Headers**: [Cabeceras HTTP que mejoran la seguridad de una aplicación web](https://developer.mozilla.org/es/docs/Web/HTTP/Headers).
+
+<a href="https://star-history.com/#Hacker-Hermanos/C2_INFRA_WORKSHOP_DEFCON32_RED_TEAM_VILLAGE&Timeline">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Hacker-Hermanos/C2_INFRA_WORKSHOP_DEFCON32_RED_TEAM_VILLAGE&type=Timeline&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Hacker-Hermanos/C2_INFRA_WORKSHOP_DEFCON32_RED_TEAM_VILLAGE&type=Timeline" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Hacker-Hermanos/C2_INFRA_WORKSHOP_DEFCON32_RED_TEAM_VILLAGE&type=Timeline" />
+ </picture>
+</a>
