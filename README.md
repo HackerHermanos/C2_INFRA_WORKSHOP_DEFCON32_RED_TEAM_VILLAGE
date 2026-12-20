@@ -8,6 +8,10 @@ You'll learn how to leverage infrastructure as code principles to create consist
 
 ![](./DC32_C2_Infrastructure.png)
 
+## Course
+
+Red Team Infrastructure Specialist is a course on building C2 infrastructure, redirectors and operator environments with infrastructure as code. Details are on [hackerhermanos.com](https://hackerhermanos.com).
+
 ## Session goals
 
 - Understand the components of a C2 infrastructure and how they work together
